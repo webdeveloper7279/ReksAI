@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
-/// Ilova ranglari (TZ bo'yicha).
+/// Ilova ranglari.
 abstract final class AppColors {
   static const bg = Color(0xFF0A1430);
   static const bgDeep = Color(0xFF070E24);
