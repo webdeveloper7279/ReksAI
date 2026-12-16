@@ -1,0 +1,12 @@
+# Ichki hujjatlar
+*.docx
+# Maxfiy sozlamalar
+.env
+*.jks
+*.keystore
+# Muhit va yig'ilgan fayllar
+.venv/
+__pycache__/
+.pytest_cache/
+build/
+.dart_tool/
