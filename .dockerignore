@@ -1,0 +1,7 @@
+.git
+app
+**/.venv
+**/__pycache__
+**/.env
+*.docx
+server/tests
